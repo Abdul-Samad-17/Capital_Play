@@ -9,7 +9,7 @@ A modern full-stack SaaS platform that digitalizes sports ground booking through
 
 [![React](https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge)]()
 [![Node.js](https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge)]()
-[![MySQL](https://img.shields.io/badge/Database-MySQL-orange?style=for-the-badge)]()
+[![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%20(Supabase)-336791?style=for-the-badge)]()
 [![Socket.io](https://img.shields.io/badge/Realtime-Socket.io-black?style=for-the-badge)]()
 [![Vercel](https://img.shields.io/badge/Frontend-Vercel-black?style=for-the-badge)]()
 [![Render](https://img.shields.io/badge/Backend-Render-blue?style=for-the-badge)]()
@@ -133,8 +133,8 @@ Players / Owners / Admins
  └─────────────────────┘
        │         │
        ▼         ▼
- MySQL DB    Socket.io
- (Railway)   Realtime
+ PostgreSQL   Socket.io
+ (Supabase)   Realtime
        │
        ▼
  Cloudinary
@@ -208,8 +208,8 @@ Players / Owners / Admins
 
 ## Database
 
-- MySQL
-- Railway Cloud Database
+- PostgreSQL
+- Supabase Managed Database
 
 ---
 
@@ -217,7 +217,7 @@ Players / Owners / Admins
 
 - Vercel
 - Render
-- Railway
+- Supabase
 - Cloudinary
 - GitHub
 
@@ -241,7 +241,7 @@ User Sends Message
 Socket.io Server
         │
         ▼
-Store in MySQL
+Store in PostgreSQL (Supabase)
         │
         ▼
 Receiver Gets Message Instantly
@@ -371,10 +371,10 @@ Node.js + Express
 
 Hosted on:
 
-**Railway**
+**Supabase**
 
 ```text
-MySQL
+PostgreSQL
 ```
 
 ---
